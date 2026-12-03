@@ -1,0 +1,22 @@
+File,Column,Description,Data_Type
+customers_raw.csv,Customer_ID,Unique customer key,Text
+customers_raw.csv,Customer_Name,Fictional synthetic customer name,Text
+customers_raw.csv,Age,Customer age in years,Integer
+customers_raw.csv,Gender,Synthetic gender category,Category
+customers_raw.csv,City,Customer city,Category
+customers_raw.csv,Employment_Status,Employment category; some labels need standardising,Category
+customers_raw.csv,Annual_Income_INR,Annual income in Indian rupees; some values are missing,Numeric
+customers_raw.csv,Education_Level,Education category; some values are missing,Category
+customers_raw.csv,Customer_Since,Date customer relationship began,Date
+loans_raw.csv,Loan_ID,Unique loan key before deliberate duplicate rows,Text
+loans_raw.csv,Customer_ID,Links loan to customer table,Text / Foreign key
+loans_raw.csv,Application_Date,Loan application date,Date
+loans_raw.csv,Loan_Type,Loan product; some labels need standardising,Category
+loans_raw.csv,Loan_Amount_INR,Approved loan principal; blank for rejected or under-review applications,Numeric
+loans_raw.csv,Interest_Rate_Pct,Annual interest rate percentage; some values are missing,Numeric
+loans_raw.csv,Loan_Term_Months,Loan duration in months,Integer
+loans_raw.csv,Monthly_EMI_INR,Estimated monthly instalment in INR,Numeric
+loans_raw.csv,Loan_Status,"Approved, Rejected, or Under Review",Category
+loans_raw.csv,Disbursement_Date,Funds disbursement date; blank for non-approved applications,Date
+loans_raw.csv,Outstanding_Amount_INR,Remaining principal balance; some values are missing,Numeric
+loans_raw.csv,Payment_Status,"On Time, Late, Default, Fully Paid; blank for non-approved applications",Category
